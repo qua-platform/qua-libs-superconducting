@@ -26,9 +26,13 @@ dependencies = [
 
 [tool.uv]
 package = false
+override-dependencies = [
+    "quam-builder @ git+https://github.com/qua-platform/quam-builder.git@v0.7.0",
+]
 
 [tool.uv.sources]
 superconducting-calibrations = { workspace = true }
+quam-builder = { git = "https://github.com/qua-platform/quam-builder.git", tag = "v0.7.0" }
 
 # Older source-only IBM packages fail to build under newer setuptools, so we pin an older one for them.
 [tool.uv.extra-build-dependencies]

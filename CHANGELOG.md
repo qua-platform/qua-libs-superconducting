@@ -1,8 +1,14 @@
 ## [Unreleased]
 
+### Added
+
+- Microwave **f-LRU** calibration nodes **26a** / **26c**, **27** driveline crosstalk matrix, and LRU/crosstalk `calibration_utils` and tests from `qua-platform/qua-libs` main (`3f36d18c`).
+
 ### Changed
 
+- Sync superconducting calibrations from `qua-platform/qua-libs` through `3f36d18c`; re-applied `qua_libs_core.telemetry` on Qualibration nodes after upstream copy.
 - Pin `qua-libs-core` to `>=0.5.2,<0.6` in the workspace, the calibration package, and the intro-to-QUAlibrate tutorial.
+- Pin `quam-builder` to git tag `v0.7.0` in the calibration package (upstream LRU stack); workspace `override-dependencies` keeps `qualibration-libs` on the same tag.
 
 ## [2026-11-13]
 

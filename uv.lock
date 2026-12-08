@@ -22,6 +22,7 @@ members = [
     "qua-libs-superconducting",
     "superconducting-calibrations",
 ]
+overrides = [{ name = "quam-builder", git = "https://github.com/qua-platform/quam-builder.git?tag=v0.7.0" }]
 
 [[package]]
 name = "a2wsgi"
@@ -3926,8 +3927,8 @@ wheels = [
 
 [[package]]
 name = "qualibration-libs"
-version = "0.3.2"
-source = { git = "https://github.com/qua-platform/qualibration-libs.git#0d3662e4119ba348f095842c01fa362aa402a72b" }
+version = "0.3.3"
+source = { git = "https://github.com/qua-platform/qualibration-libs.git#62933bac99898ebae9bd633d1556c554267a6c73" }
 dependencies = [
     { name = "colorama" },
     { name = "lmfit" },
@@ -3968,8 +3969,8 @@ wheels = [
 
 [[package]]
 name = "quam-builder"
-version = "0.6.0"
-source = { git = "https://github.com/qua-platform/quam-builder.git?tag=v0.6.0#ec436282166cb97626767a9b7a0f68a28fceb790" }
+version = "0.7.0"
+source = { git = "https://github.com/qua-platform/quam-builder.git?tag=v0.7.0#4f8b2acafb9538b7d4b3fcebd55336bf8a4d7266" }
 dependencies = [
     { name = "qcodes-contrib-drivers", version = "0.23.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "qcodes-contrib-drivers", version = "0.24.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
@@ -4665,7 +4666,7 @@ requires-dist = [
     { name = "qualibrate", specifier = ">=1.0.2" },
     { name = "qualibration-libs", git = "https://github.com/qua-platform/qualibration-libs.git" },
     { name = "quam", specifier = ">=0.5.0a1" },
-    { name = "quam-builder", git = "https://github.com/qua-platform/quam-builder.git?tag=v0.6.0" },
+    { name = "quam-builder", git = "https://github.com/qua-platform/quam-builder.git?tag=v0.7.0" },
     { name = "scikit-learn", specifier = ">=1.5.0" },
     { name = "scipy", specifier = ">=1.13.1" },
     { name = "tomli", marker = "python_full_version < '3.11'", specifier = ">=2.0.1" },
