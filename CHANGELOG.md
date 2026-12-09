@@ -12,6 +12,10 @@
 - Pin `qua-libs-core` to `>=0.5.2,<0.6` in the workspace, the calibration package, and the intro-to-QUAlibrate tutorial.
 - Pin `quam-builder` to git tag `v0.7.0` in the calibration package (upstream LRU stack); workspace `override-dependencies` keeps `qualibration-libs` on the same tag.
 
+### Fixed
+
+- List LRU nodes **26a** / **26c** in nightly smoke `known_broken.txt` with their expected hardware-free QUAM errors.
+
 ## [2026-11-13]
 
 ### Added
