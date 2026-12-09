@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [2026-12-09]
+
 ### Added
 
 - Microwave **f-LRU** calibration nodes **26a** / **26c**, **27** driveline crosstalk matrix, and LRU/crosstalk `calibration_utils` and tests from `qua-platform/qua-libs` main (`3f36d18c`).
