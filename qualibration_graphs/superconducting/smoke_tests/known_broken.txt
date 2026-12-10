@@ -24,3 +24,5 @@
 CZ_calibrations/30_cz_iswap_flux_bootstrap.py                 | has freq_vs_flux_01_quad_term=0                       # needs-prior-calibration: moving qubit's freq_vs_flux_01_quad_term (node 09a) is zero
 CZ_calibrations/31_chevron_11_20.py                           | has freq_vs_flux_01_quad_term=0                       # needs-prior-calibration: moving qubit's freq_vs_flux_01_quad_term (node 09a) is zero
 CZ_calibrations/36_bell_state_tomography.py                   | has no readout confusion matrix                       # needs-prior-calibration: pair readout confusion matrix (node 35) missing
+1Q_calibrations/26a_lru_calibration.py                        | out of reach of the XY port                           # smoke-quam: fake transmon IF band cannot place LRU pump on MW-FEM q1
+1Q_calibrations/26c_lru_phase_compensation.py                 | No microwave LRU stored for                           # needs-prior-calibration: LRU table from node 26a missing on fake QUAM
