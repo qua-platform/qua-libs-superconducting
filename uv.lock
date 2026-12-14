@@ -3701,7 +3701,7 @@ wheels = [
 
 [[package]]
 name = "qua-libs-core"
-version = "0.5.2"
+version = "0.5.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "opentelemetry-api" },
@@ -3710,9 +3710,9 @@ dependencies = [
     { name = "tomli", marker = "python_full_version < '3.11'" },
     { name = "uptrace" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0f/fc/ab143a80bb4cefce884c439b87efc0224d94057dd37fde71865cebea5c1e/qua_libs_core-0.5.2.tar.gz", hash = "sha256:2a4121dd5f2f2249abd7d6b9637b7ac2a641be2450b2a7143f1a4fd959f63bb4", size = 27169, upload-time = "2026-11-18T15:33:32.229Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d1/c7/ca71f5b39ff2721818adb63f7ff3ba99433fde077de232d59ba27242a9c2/qua_libs_core-0.5.4.tar.gz", hash = "sha256:ffb76eb6872c009ddb982b76948876c49f0203f4c9e36e5dcdb84a132bbcc719", size = 27169, upload-time = "2026-12-14T17:30:28.815Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/98/1b/c8149b5a15b9a79794b819f4328cdfd93065bac2f29e273aaa1882d839ed/qua_libs_core-0.5.2-py3-none-any.whl", hash = "sha256:1c7474263b0bae991903d10f22e85c894e7cbb96beb30ac8e6b47f450c6e97e9", size = 38041, upload-time = "2026-11-18T15:33:31.21Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/5c/4ca221c67348fcfe3a0ad46c002829696fc3cce9bd1f1a97c139302e97c0/qua_libs_core-0.5.4-py3-none-any.whl", hash = "sha256:c95fd1818aad6a25212d1dea43ea7da76b4acce9cd744f81aa5140a6b18d9f43", size = 38047, upload-time = "2026-12-14T17:30:27.788Z" },
 ]
 
 [[package]]

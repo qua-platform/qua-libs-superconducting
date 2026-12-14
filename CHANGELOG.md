@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+### Changed
+
+- Lock `qua-libs-core` at 0.5.4, which requires `uptrace>=1.28.1`. This keeps the upgrade job from falling back to an old `uptrace` that fails to import with the current OpenTelemetry SDK.
+
 ## [2026-12-09]
 
 ### Added
