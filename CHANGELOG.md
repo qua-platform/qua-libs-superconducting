@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [2026-12-15]
+
 ### Added
 
 - Pulsed and continuous dynamical decoupling nodes (**06c** / **06d**), **40_cz_unitary_MEADD**, and supporting `calibration_utils` / tests from `qua-platform/qua-libs` main (`151494a8`).
