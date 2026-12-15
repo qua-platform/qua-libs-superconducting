@@ -85,6 +85,8 @@ def _seed_static_placeholders(qubit) -> None:
         axis_angle=0.0,
         detuning=0,
     )
+    # Constant-envelope drive that nodes stretch into a long lock pulse (only its shape is used).
+    qubit.xy.operations["x180_Square"] = SquarePulse(length=40, amplitude=0.1)
     qubit.resonator.operations["const"] = SquarePulse(length=1000, amplitude=0.05)
     if DrachmaReadoutPulse is not None:  # quam-builder >= 0.5.0 (pinned to v0.6.0)
         qubit.resonator.operations["readout_drachma"] = DrachmaReadoutPulse(
