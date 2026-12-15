@@ -1,8 +1,19 @@
 ## [Unreleased]
 
+### Added
+
+- Pulsed and continuous dynamical decoupling nodes (**06c** / **06d**), **40_cz_unitary_MEADD**, and supporting `calibration_utils` / tests from `qua-platform/qua-libs` main (`151494a8`).
+
 ### Changed
 
+- Sync superconducting calibrations from `qua-platform/qua-libs` through `151494a8`; re-applied `qua_libs_core.telemetry` on Qualibration nodes after upstream copy.
+- Pin `quam-builder` to git tag **v0.9.0** (LRU components moved upstream); workspace `override-dependencies` aligned.
 - Lock `qua-libs-core` at 0.5.4, which requires `uptrace>=1.28.1`. This keeps the upgrade job from falling back to an old `uptrace` that fails to import with the current OpenTelemetry SDK.
+
+### Removed
+
+- Legacy `dynamical_decoupling` calibration utils and **06c_dynamical_decoupling** node (replaced by pulsed/continuous DD stack).
+- Local `quam_config/lru_components.py` (use `quam-builder` v0.9.0 LRU types).
 
 ## [2026-12-09]
 
