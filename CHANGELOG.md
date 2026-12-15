@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+### Fixed
+
+- Nightly smoke test: add an `x180_Square` operation to the fake QUAM so the continuous dynamical decoupling node builds, list node 40 as needing the node 35 confusion matrix, and update the expected 26c error text for quam-builder v0.9.0.
+
 ## [2026-12-15]
 
 ### Added
